@@ -1,0 +1,24 @@
+body{
+   background-image:url(./istockphoto-1035676256-612x612.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+   overflow: hidden;
+}
+img{
+    height: 100px;
+    position: absolute;
+    top: 400px;
+    left: 100px;
+    animation: ballon 2s linear infinite alternate;
+}
+@keyframes ballon{
+    0%{
+    top: 100%;
+    left: 100%;
+    }
+
+    100%{
+        top: 400px;
+        left: 100px;;
+    }
+}
